@@ -1,4 +1,4 @@
-# 🏡 Bon Voyage – Airbnb Clone Web Application
+# 🏡 Bon Voyage – Airbnb Web Application
 
 Bon Voyage is a full-stack Airbnb-inspired web application that allows users to explore, list, and book accommodations. This project is built to understand real-world web development concepts such as user authentication, CRUD operations, and database integration.
 
@@ -37,7 +37,7 @@ Tools:
 ## ⚙️ How to Run the Project
 
 1. Clone the repository
-   git clone https://github.com/your-username/airbnbProject1.git
+   git clone https://Smridhi17/airbnbProject1.git
 
 2. Open the project in your IDE
 
